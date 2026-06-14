@@ -1,0 +1,31 @@
+{
+  "name": "quantlogix",
+  "owner": {
+    "name": "QuantLogix",
+    "email": "support@quantlogix.ai",
+    "url": "https://quantlogix.ai"
+  },
+  "metadata": {
+    "description": "QuantLogix plugins for Claude — live 5-factor stock signals, a verified track record, screeners, theme baskets, and multi-agent research, all gated by your QuantLogix subscription tier."
+  },
+  "plugins": [
+    {
+      "name": "quantlogix-signals",
+      "source": "./quantlogix-signals",
+      "description": "Live 5-factor stock signals, the verified track record, screeners, theme baskets, market overview, macro & news — QuantLogix's markets intelligence inside Claude. Free tier works out of the box; Pro/Institutional unlock day/swing signals, microstructure, and the multi-criteria screener.",
+      "keywords": ["stocks", "trading", "signals", "quant", "market-data", "finance"]
+    },
+    {
+      "name": "quantlogix-quant",
+      "source": "./quantlogix-quant",
+      "description": "The Pro+ quant surface for AI agent builders — multi-criteria screener, batch signals, microstructure, day/swing signals, 13F institutional flow, options flow, FX, and tier-metered theme baskets, plus a quant-workflow subagent that chains screen → enrich → verify.",
+      "keywords": ["quant", "api", "screener", "microstructure", "agent", "trading"]
+    },
+    {
+      "name": "quantlogix-research",
+      "source": "./quantlogix-research",
+      "description": "The analyst surface — a bull/bear due-diligence subagent, the verified engine track record + model card, 13F ownership, earnings setups, and corporate events. Lead every call with the audited record.",
+      "keywords": ["research", "due-diligence", "track-record", "earnings", "13f"]
+    }
+  ]
+}

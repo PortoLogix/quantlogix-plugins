@@ -1,0 +1,15 @@
+{
+  "name": "quantlogix-research",
+  "version": "0.1.0",
+  "description": "The analyst surface — a due-diligence subagent that gathers QuantLogix's full evidence set (signal, microstructure, 13F ownership, earnings setup, news) and produces a structured bull/bear verdict grounded in the verified engine track record + model card.",
+  "author": {
+    "name": "QuantLogix",
+    "email": "support@quantlogix.ai",
+    "url": "https://quantlogix.ai"
+  },
+  "homepage": "https://quantlogix.ai/proof",
+  "repository": "https://github.com/PortoLogix/quantlogix-plugins",
+  "license": "SEE LICENSE IN LICENSE",
+  "keywords": ["research", "due-diligence", "track-record", "earnings", "13f", "mcp"],
+  "mcpServers": "./.mcp.json"
+}

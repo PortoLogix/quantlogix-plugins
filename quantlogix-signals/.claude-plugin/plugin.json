@@ -1,0 +1,15 @@
+{
+  "name": "quantlogix-signals",
+  "version": "0.1.0",
+  "description": "Live 5-factor stock signals, the verified track record, screeners, theme baskets, market overview, macro & news — QuantLogix's markets intelligence engine inside Claude. Free tier works out of the box; Pro/Institutional unlock day/swing signals, microstructure, and the multi-criteria screener.",
+  "author": {
+    "name": "QuantLogix",
+    "email": "support@quantlogix.ai",
+    "url": "https://quantlogix.ai"
+  },
+  "homepage": "https://quantlogix.ai/mcp-docs",
+  "repository": "https://github.com/PortoLogix/quantlogix-plugins",
+  "license": "SEE LICENSE IN LICENSE",
+  "keywords": ["stocks", "trading", "signals", "quant", "finance", "market-data", "screener", "baskets", "mcp"],
+  "mcpServers": "./.mcp.json"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "quantlogix-quant",
+  "version": "0.1.0",
+  "description": "The Pro+ quant surface for AI agent builders — multi-criteria screener, batch signals, microstructure, day/swing signals, 13F institutional flow, options flow, FX, and tier-metered theme baskets, plus a quant-workflow subagent that chains screen -> enrich -> verify against the verified track record.",
+  "author": {
+    "name": "QuantLogix",
+    "email": "support@quantlogix.ai",
+    "url": "https://quantlogix.ai"
+  },
+  "homepage": "https://quantlogix.ai/mcp-docs",
+  "repository": "https://github.com/PortoLogix/quantlogix-plugins",
+  "license": "SEE LICENSE IN LICENSE",
+  "keywords": ["quant", "api", "mcp", "screener", "microstructure", "agent", "trading", "13f"],
+  "mcpServers": "./.mcp.json"
+}
