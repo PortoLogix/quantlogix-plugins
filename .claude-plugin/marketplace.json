@@ -26,6 +26,12 @@
       "source": "./quantlogix-research",
       "description": "The analyst surface — a bull/bear due-diligence subagent, the verified engine track record + model card, 13F ownership, earnings setups, and corporate events. Lead every call with the audited record.",
       "keywords": ["research", "due-diligence", "track-record", "earnings", "13f"]
+    },
+    {
+      "name": "quantlogix-banker",
+      "source": "./quantlogix-banker",
+      "description": "The deal-team surface for Institutional subscribers — the deals database (public-target M&A, private acquisitions, financings), banker pack data, ranked likely buyers and an implied valuation range with numbered sources, plus /ql-buyers and /ql-precedents.",
+      "keywords": ["investment-banking", "m&a", "precedents", "comps", "buyers"]
     }
   ]
 }

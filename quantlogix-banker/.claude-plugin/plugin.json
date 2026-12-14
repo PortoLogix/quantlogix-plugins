@@ -1,0 +1,15 @@
+{
+  "name": "quantlogix-banker",
+  "version": "0.1.0",
+  "description": "The deal-team surface — QuantLogix's deals database (public-target M&A, private acquisitions, private financings), banker pack data, ranked likely buyers and implied valuation with numbered sources, for investment bankers and corporate development on the Institutional plan.",
+  "author": {
+    "name": "QuantLogix",
+    "email": "support@quantlogix.ai",
+    "url": "https://quantlogix.ai"
+  },
+  "homepage": "https://quantlogix.ai/banker",
+  "repository": "https://github.com/PortoLogix/quantlogix-plugins",
+  "license": "SEE LICENSE IN LICENSE",
+  "keywords": ["investment-banking", "m&a", "precedents", "comps", "buyers", "private-markets", "mcp"],
+  "mcpServers": "./.mcp.json"
+}
