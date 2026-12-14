@@ -7,6 +7,7 @@ QuantLogix's markets-intelligence engine — **live 5-factor stock signals, a ve
 /plugin install quantlogix-signals@quantlogix      # traders
 /plugin install quantlogix-quant@quantlogix        # quant devs / agent builders (Pro+)
 /plugin install quantlogix-research@quantlogix     # analysts — full bull/bear DD
+/plugin install quantlogix-banker@quantlogix       # deal teams — precedents, buyers, valuation (Institutional)
 ```
 
 | Plugin | For | Highlights |
@@ -14,6 +15,7 @@ QuantLogix's markets-intelligence engine — **live 5-factor stock signals, a ve
 | **[quantlogix-signals](./quantlogix-signals)** | Traders | `/ql-signal`, `/ql-proof`, `/ql-screen`, `/ql-baskets`, `/ql-market` + a signal-interpretation skill. Free tier works out of the box. |
 | **[quantlogix-quant](./quantlogix-quant)** | Agent builders (Pro+) | A `quant-workflow` subagent (screen → enrich → verify) + the full Pro+ tool grammar. |
 | **[quantlogix-research](./quantlogix-research)** | Analysts | A `quantlogix-analyst` due-diligence subagent + `/ql-dd`, anchored in the verified record. |
+| **[quantlogix-banker](./quantlogix-banker)** | Deal teams | Precedents, likely buyers, banker pack data and an implied valuation range with sources, via `get_banker_suite` + `/ql-buyers`, `/ql-precedents`. Institutional. |
 
 ## How it works
 

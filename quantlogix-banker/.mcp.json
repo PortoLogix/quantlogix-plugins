@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "quantlogix": {
+      "type": "http",
+      "url": "https://quantlogix.ai/api/mcp"
+    }
+  }
+}
